@@ -21,7 +21,7 @@
 		"cz-conventional-changelog": "3.3.0",
 		"lerna": "4.0.0",
 		"sass": "1.38.0",
-		"glob": "7.1.7"
+		"glob": "14.0.6"
 	},
 	"config": {
 		"commitizen": {
